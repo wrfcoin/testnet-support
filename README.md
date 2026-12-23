@@ -10,7 +10,8 @@ Public testnet launch: **2026-10-22**. Testnet tokens have no monetary value, an
 
 - [WRFCoin website](https://wrfcoin.com)
 - [Public testnet quickstart](https://github.com/wrfcoin/docs/blob/main/testnet/quickstart.md)
-- [Help and bug reports](https://github.com/wrfcoin/testnet-support)
+- [Help: read the support guide](SUPPORT.md), no account needed
+- [Report a bug or ask a question](https://github.com/wrfcoin/testnet-support/issues/new/choose) (public; needs a GitHub account)
 - [Security reporting](SECURITY.md)
 
 ## Today and planned work
